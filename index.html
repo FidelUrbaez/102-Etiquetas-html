@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <title>102 Etiquetas HTML</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+    <h1 style="text-align:center;">102 Etiquetas html</h1>
+    <p style="text-align:center;">En esta pagina se presentan las 102 etiquetas más comunes en
+      HTML.</p>
+      <hr>
+    </header>
+    
+    <h2>1.&lt;DOCTYPE&gt;:</h2>
+    <p> Define el tipo de documento y la versión de HTML que se está utilizando.</p>
+    <h3>Ejemplo:</h3>
+    <p>&lt;!DOCTYPE html&gt;</p>
+    <h3>Elemento adicional:</h3>
+    <p>la declaración &lt;!DOCTYPE&gt; debe ser la primera línea en un
+      documento HTML.</p><br>
+
+    <h2>2.&lt;HTML&gt;:</h2>
+    <p> Define el inicio y el fin de un documento HTML.</p>
+    <h3>Ejemplo:</h3>
+
+    <p>&lt;html&gt;</p>
+    <p>&lt;!......Contenido......&gt;</p>
+    <p>&lt;/html&gt;</p>
+    <h3>Elemento adicional:</h3>
+    <p>la etiqueta &lt;html&gt; puede llevar atributos adicionales, siendo el
+      más común "Lang" </p>
+    <p>que indica el idioma principal del contenido de la página</p><br>
+
+    <h2>3.&lt;HEAD&gt;:</h2>
+    <p> Contiene metadatos sobre el documento, como el título y enlaces a hojas
+      de estilo.</p>
+    <h3>Ejemplo:</h3>
+    <p>&lt;head&gt;</p>
+    <p>&lt;title&gt;Mi Pagina&lt;/title&gt;</p>
+    <p>&lt;/head&gt;</p>
+    <h3>Elemento adicional:</h3>
+    <p>la etiqueta &lt;head&gt; puede incluir etiquetas como &lt;meta&gt; para
+      definir la codificación de caracteres</p>
+    <p>o enlaces a hojas de estilo externas.</p><br>
+
+    <h2>4.&lt;TITLE&gt;:</h2>
+    <p> Define el título del documento que aparece en la pestaña del
+      navegador.</p>
+    <h3>Ejemplo:</h3>
+    <p>&lt;title&gt; Biografia de Fidel &lt;/title&gt;</p>
+    <h3>Elemento adicional:</h3>
+    <p>la etiqueta &lt;title&gt; debe ser única en cada página y debe describir
+      el contenido de la misma.</p><br>
+
+    <h2>5.&lt;BODY&gt;:</h2>
+    <p>Contiene el contenido visible de la página web.</p>
+    <h3>Ejemplo:</h3>
+    <p>&lt;body&gt;</p>
+    <p>&lt;h1&gt;Hola Mundo&lt;/h1&gt;</p>
+    <p>&lt;/body&gt;</p>
+    <h3>Elemento adicional:</h3>
+    <p>la etiqueta &lt;body&gt; puede llevar atributos como "bgcolor" para
+      definir el color de fondo</p>
+    <p>o "text" para definir el color del texto.</p><br>
+
+    <h2>6.&lt;META&gt;:</h2>
+    <p>Proporciona metadatos sobre el documento, como la descripción, palabras
+      clave y autor.</p>
+    <h3>Ejemplo:</h3>
+    <p>&lt;meta charset="UTF-8"&gt;</p>
+    <h3>Elemento adicional:</h3>
+    <p>la etiqueta &lt;meta&gt; puede incluir atributos como "name" y
+    "content" para definir metadatos específicos.</p><br>
+
+    <h2>7.&lt;BASE&gt;:</h2>
+    <p>Relaciona el documento con recursos externos (hojas de estilo, íconos).</p>
+    <h3>Ejemplo:</h3>
+    <p>&lt;base href="https://ejemplo.com/"&gt;</p>
+    <h3>Elemento adicional:</h3>
+    <p>la etiqueta &lt;base&gt; debe aparecer dentro de la sección &lt;head&gt; y
+      define la URL base para todos los enlaces relativos en el documento.</p><br>
+
+    <h2>8.&lt;LINK&gt;:</h2>
+    <p>Define la relación entre el documento actual y un recurso externo.</p>
+    <h3>Ejemplo:</h3>
+    <p>&lt;link rel="stylesheet" href="estilos.css"&gt;</p>
+    <h3>Elemento adicional:</h3>
+    <p>la etiqueta &lt;link&gt; se utiliza comúnmente para vincular hojas de estilo
+      externas al documento.</p><br>
+
+    <h2>9.&lt;STYLE&gt;:</h2>
+    <p>Define estilos CSS para el documento.</p>
+    <h3>Ejemplo:</h3>
+    <p>&lt;style&gt;</p>
+    <p>  h1 { color: blue; }</p>
+    <p>&lt;/style&gt;</p>
+    <h3>Elemento adicional:</h3>
+    <p>la etiqueta &lt;style&gt; se utiliza para incluir CSS directamente en el
+      documento HTML.</p><br>
+
+    <h2>10.&lt;SCRIPT&gt;:</h2>
+    <p>Define un script de programación, como JavaScript, que se ejecutará en el
+      navegador.</p>
+    <h3>Ejemplo:</h3>
+    <p>&lt;script src="script.js"&gt;&lt;/script&gt;</p>
+    <h3>Elemento adicional:</h3>
+    <p>la etiqueta &lt;script&gt; puede incluir el atributo "defer" para
+      cargar el script de manera asíncrona.</p><br>
+
+    <h2>11.&lt;H1-H6&gt;:</h2>
+    <p>Define los encabezados de diferentes niveles, desde h1 (más importante) hasta
+      h6 (menos importante).</p>
+    <h3>Ejemplo:</h3>
+    <p>&lt;h1&gt;Encabezado de nivel 1&lt;/h1&gt;</p>
+    <p>&lt;h2&gt;Encabezado de nivel 2&lt;/h2&gt;</p>
+    <p>&lt;h3&gt;Encabezado de nivel 3&lt;/h3&gt;</p>
+    <p>&lt;h4&gt;Encabezado de nivel 4&lt;/h4&gt;</p>
+    <p>&lt;h5&gt;Encabezado de nivel 5&lt;/h5&gt;</p>
+    <p>&lt;h6&gt;Encabezado de nivel 6&lt;/h6&gt;</p>
+    <h3>Elemento adicional:</h3>
+    <p>las etiquetas de encabezado ayudan a estructurar el contenido y mejorar la
+      accesibilidad.</p><br>
+
+    <h2>12.&lt;p&gt;:</h2>
+      <p>Define un párrafo de texto.</p>
+      <h3>Ejemplo:</h3>
+      <p>&lt;p&gt;Este es un párrafo de ejemplo.&lt;/p&gt;</p>
+      <h3>Elemento adicional:</h3>
+      <p>la etiqueta &lt;p&gt; puede contener texto, enlaces y otros elementos
+        en línea.</p><br>
+
+        <h2>13.&lt;a&gt;:</h2>
+        <p>Define un hipervínculo que enlaza a otra página o recurso.</p>
+        <h3>Ejemplo:</h3>
+        <p>&lt;a href="https://www.ejemplo.com"&gt;Visitar Ejemplo&lt;/a&gt;</p>
+        <h3>Elemento adicional:</h3>
+        <p>la etiqueta &lt;a&gt; puede incluir el atributo "target" para abrir el
+          enlace en una nueva pestaña o ventana.</p><br>
+
+        <h2>14.&lt;br&gt;:</h2>
+        <p>Define un salto de línea.</p>
+        <h3>Ejemplo:</h3>
+        <p>&lt;br&gt;</p>
+        <h3>Elemento adicional:</h3>
+        <p>la etiqueta &lt;br&gt; es una etiqueta vacía y no requiere una etiqueta de cierre.</p><br>
+
+        <h2>15.&lt;hr&gt;:</h2>
+        <p>Define una línea horizontal que separa secciones de contenido.</p>
+        <h3>Ejemplo:</h3>
+        <p>&lt;hr&gt;</p>
+        <h3>Elemento adicional:</h3>
+        <p>la etiqueta &lt;hr&gt; es una etiqueta vacía y no requiere una etiqueta de cierre.</p><br>
+
+        <h2>16.&lt;img&gt;:</h2>
+        <p>Define una imagen.</p>
+        <h3>Ejemplo:</h3>
+        <p>&lt;img src="imagen.jpg" alt="Descripción de la imagen"&gt;</p>
+        <h3>Elemento adicional:</h3>
+        <p>la etiqueta &lt;img&gt; es una etiqueta vacía y no requiere una etiqueta de cierre.</p><br>
+
+        <h2>17.&lt;ul&gt;:</h2>
+        <p>Define una lista desordenada.</p>
+        <h3>Ejemplo:</h3>
+        <p>&lt;ul&gt;</p>
+        <p>&nbsp;&nbsp;&lt;li&gt;Elemento 1&lt;/li&gt;</p>
+        <p>&nbsp;&nbsp;&lt;li&gt;Elemento 2&lt;/li&gt;</p>
+        <p>&lt;/ul&gt;</p>
+        <h3>Elemento adicional:</h3>
+        <p>la etiqueta &lt;ul&gt; se utiliza para agrupar elementos de lista no ordenados.</p><br>
+
+        <h2>18.&lt;ol&gt;:</h2>
+        <p>Define una lista ordenada.</p>
+        <h3>Ejemplo:</h3>
+        <p>&lt;ol&gt;</p>
+        <p>&nbsp;&nbsp;&lt;li&gt;Elemento 1&lt;/li&gt;</p>
+        <p>&nbsp;&nbsp;&lt;li&gt;Elemento 2&lt;/li&gt;</p>
+        <p>&lt;/ol&gt;</p>
+        <h3>Elemento adicional:</h3>
+        <p>la etiqueta &lt;ol&gt; se utiliza para agrupar elementos de lista ordenados.</p><br>
+
+        <h2>19.&lt;li&gt;:</h2>
+        <p>Define un elemento de lista dentro de una lista ordenada o desordenada.</p>
+        <h3>Ejemplo:</h3>
+        <p>&lt;li&gt;Elemento de lista&lt;/li&gt;</p>
+        <h3>Elemento adicional:</h3>
+        <p>la etiqueta &lt;li&gt; se utiliza para representar un elemento en una lista.</p><br>
+
+        <h2>20.&lt;table&gt;:</h2>
+        <p>Define una tabla.</p>
+        <h3>Ejemplo:</h3>
+        <p>&lt;table&gt;</p>
+        <p>&nbsp;&nbsp;&lt;tr&gt;</p>
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;th&gt;Encabezado 1&lt;/th&gt;</p>
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;th&gt;Encabezado 2&lt;/th&gt;</p>
+        <p>&nbsp;&nbsp;&lt;/tr&gt;</p>
+        <p>&nbsp;&nbsp;&lt;tr&gt;</p>
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Dato 1&lt;/td&gt;</p>
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Dato 2&lt;/td&gt;</p>
+        <p>&nbsp;&nbsp;&lt;/tr&gt;</p>
+        <p>&lt;/table&gt;</p>
+
+        <table border="1">
+          <tr>
+            <th>Encabezado 1</th>
+            <th>Encabezado 2</th>
+          </tr>
+          <tr>
+            <td>Dato 1</td>
+            <td>Dato 2</td>
+          </tr>
+        </table>
+
+        <h3>Elemento adicional:</h3>
+        <p>la etiqueta &lt;table&gt; se utiliza para crear tablas en HTML.</p><br>
+
+  <h2>21.&lt;tr&gt;:</h2>
+  <p>Define una fila en una tabla.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;tr&gt;</p>
+  <p>&nbsp;&nbsp;&lt;td&gt;Dato 1&lt;/td&gt;</p>
+  <p>&nbsp;&nbsp;&lt;td&gt;Dato 2&lt;/td&gt;</p>
+  <p>&lt;/tr&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;tr&gt; se utiliza para agrupar celdas en una fila de tabla.</p><br>
+
+  <h2>22.&lt;td&gt;:</h2>
+  <p>Define una celda en una tabla.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;td&gt;Dato 1&lt;/td&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;td&gt; se utiliza para representar un dato en una tabla.</p><br>
+
+  <h2>23.&lt;th&gt;:</h2>
+  <p>Define una celda de encabezado en una tabla.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;th&gt;Encabezado 1&lt;/th&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;th&gt; se utiliza para representar un encabezado en una tabla.</p><br>
+
+  <h2>24.&lt;caption&gt;:</h2>
+  <p>Define un título para una tabla.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;caption&gt;Título de la tabla&lt;/caption&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;caption&gt; se utiliza para proporcionar un título o descripción para una tabla.</p><br>
+
+  <h2>25.&lt;form&gt;:</h2>
+  <p>Define un formulario para la entrada de datos.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;form&gt;</p>
+  <p>&nbsp;&nbsp;&lt;label&gt;Nombre:&lt;/label&gt;</p>
+  <p>&nbsp;&nbsp;&lt;input type="text" name="nombre"&gt;</p>
+  <p>&nbsp;&nbsp;&lt;input type="submit" value="Enviar"&gt;</p>
+  <p>&lt;/form&gt;</p>
+  <form>
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre">
+    <input type="submit" value="Enviar">
+  </form>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;form&gt; se utiliza para crear formularios en HTML.</p><br>
+
+  <h2>26.&lt;input&gt;:</h2>
+  <p>Define un campo de entrada en un formulario.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;input type="text" name="nombre"&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;input&gt; se utiliza para crear campos de entrada en formularios.</p><br>
+
+  <h2>27.&lt;label&gt;:</h2>
+  <p>Define una etiqueta para un elemento de formulario.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;label for="nombre"&gt;Nombre:&lt;/label&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;label&gt; se utiliza para asociar un texto descriptivo con un elemento de formulario.</p><br>
+
+  <h2>28.&lt;button&gt;:</h2>
+  <p>Define un botón en un formulario.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;button type="submit"&gt;Enviar&lt;/button&gt;</p>
+  <button type="submit">Enviar</button>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;button&gt; se utiliza para crear botones en formularios.</p><br>
+
+  <h2>29.&lt;select&gt;:</h2>
+  <p>Define un menú desplegable en un formulario.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;select name="opciones"&gt;</p>
+  <p>&nbsp;&nbsp;&lt;option value="opcion1"&gt;Opción 1&lt;/option&gt;</p>
+  <p>&nbsp;&nbsp;&lt;option value="opcion2"&gt;Opción 2&lt;/option&gt;</p>
+  <p>&lt;/select&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;select&gt; se utiliza para crear menús desplegables en formularios.</p><br>
+
+  <h2>30.&lt;option&gt;:</h2>
+  <p>Define una opción en un menú desplegable.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;option value="opcion1"&gt;Opción 1&lt;/option&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;option&gt; se utiliza para representar una opción en un menú desplegable.</p><br>
+
+  <h2>31.&lt;textarea&gt;:</h2>
+  <p>Define un área de texto para la entrada de múltiples líneas.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;textarea name="mensaje" rows="4" cols="50"&gt;Escribe tu mensaje aquí...&lt;/textarea&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;textarea&gt; se utiliza para crear un área de texto en formularios.</p><br>
+
+  <h2>32.&lt;fieldset&gt;:</h2>
+  <p>Define un grupo de elementos relacionados en un formulario.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;fieldset&gt;</p>
+  <p>&nbsp;&nbsp;&lt;legend&gt;Información Personal&lt;/legend&gt;</p>
+  <p>&nbsp;&nbsp;&lt;label for="nombre"&gt;Nombre:&lt;/label&gt;</p>
+  <p>&nbsp;&nbsp;&lt;input type="text" id="nombre" name="nombre"&gt;</p>
+  <p>&lt;/fieldset&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;fieldset&gt; se utiliza para agrupar elementos de formulario relacionados.</p><br>
+
+  <h2>33.&lt;legend&gt;:</h2>
+  <p>Define un título para un grupo de elementos en un formulario.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;legend&gt;Información Personal&lt;/legend&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;legend&gt; se utiliza para proporcionar un título a un grupo de elementos en un formulario.</p><br>
+
+  <h2>34.&lt;div&gt;:</h2>
+  <p>Define una sección o contenedor genérico en un documento HTML.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;div&gt;</p>
+  <p>&nbsp;&nbsp;&lt;h2&gt;Título de la sección&lt;/h2&gt;</p>
+  <p>&nbsp;&nbsp;&lt;p&gt;Contenido de la sección...&lt;/p&gt;</p>
+  <p>&lt;/div&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;div&gt; se utiliza para agrupar elementos y aplicar estilos o scripts a un bloque de contenido.</p><br>
+
+  <h2>35.&lt;span&gt;:</h2>
+  <p>Define un contenedor en línea genérico para texto o elementos.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;span&gt;Texto en línea&lt;/span&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;span&gt; se utiliza para aplicar estilos o scripts a un fragmento de texto en línea.</p><br>
+
+  <h2>36.&lt;header&gt;:</h2>
+  <p>Define el encabezado de una sección o página.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;header&gt;</p>
+  <p>&nbsp;&nbsp;&lt;h1&gt;Título de la página&lt;/h1&gt;</p>
+  <p>&nbsp;&nbsp;&lt;p&gt;Descripción de la página...&lt;/p&gt;</p>
+  <p>&lt;/header&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;header&gt; se utiliza para definir el encabezado de una sección o página.</p><br>
+
+  <h2>37.&lt;footer&gt;:</h2>
+  <p>Define el pie de página de una sección o página.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;footer&gt;</p>
+  <p>&nbsp;&nbsp;&lt;p&gt;Derechos reservados...&lt;/p&gt;</p>
+  <p>&lt;/footer&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;footer&gt; se utiliza para definir el pie de página de una sección o página.</p><br>
+
+  <h2>38.&lt;section&gt;:</h2>
+  <p>Define una sección en un documento HTML.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;section&gt;</p>
+  <p>&nbsp;&nbsp;&lt;h2&gt;Título de la sección&lt;/h2&gt;</p>
+  <p>&nbsp;&nbsp;&lt;p&gt;Contenido de la sección...&lt;/p&gt;</p>
+  <p>&lt;/section&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;section&gt; se utiliza para agrupar contenido temáticamente relacionado.</p><br>
+   
+  <h2>39.&lt;article&gt;:</h2>
+  <p>Define un artículo independiente en un documento HTML.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;article&gt;</p>
+  <p>&nbsp;&nbsp;&lt;h2&gt;Título del artículo&lt;/h2&gt;</p>
+  <p>&nbsp;&nbsp;&lt;p&gt;Contenido del artículo...&lt;/p&gt;</p>
+  <p>&lt;/article&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;article&gt; se utiliza para representar un contenido independiente y autocontenido.</p><br>
+
+  <h2>40.&lt;aside&gt;:</h2>
+  <p>Define contenido relacionado pero independiente del contenido principal.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;aside&gt;</p>
+  <p>&nbsp;&nbsp;&lt;p&gt;Contenido adicional...&lt;/p&gt;</p>
+  <p>&lt;/aside&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;aside&gt; se utiliza para representar contenido que está relacionado con el contenido circundante, pero que puede ser considerado aparte.</p><br>
+
+ <h2>41.&lt;nav&gt;:</h2>
+  <p>Define un bloque de navegación con enlaces a otras páginas o secciones.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;nav&gt;</p>
+  <p>&nbsp;&nbsp;&lt;ul&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;&lt;a href="#inicio"&gt;Inicio&lt;/a&gt;&lt;/li&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;&lt;a href="#etiquetas"&gt;Etiquetas&lt;/a&gt;&lt;/li&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;&lt;a href="#ejemplo"&gt;Ejemplo&lt;/a&gt;&lt;/li&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;/ul&gt;</p>
+  <p>&lt;/nav&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;nav&gt; se utiliza para definir un bloque de navegación en un documento HTML.</p><br>
+
+  <h2>42.&lt;main&gt;:</h2>
+  <p>Define el contenido principal de un documento HTML.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;main&gt;</p>
+  <p>&nbsp;&nbsp;&lt;h1&gt;Título principal&lt;/h1&gt;</p>
+  <p>&nbsp;&nbsp;&lt;p&gt;Contenido principal...&lt;/p&gt;</p>
+  <p>&lt;/main&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;main&gt; se utiliza para encapsular el contenido principal de un documento, excluyendo encabezados, pies de página y barras laterales.</p><br>
+
+  <h2>43.&lt;iframe&gt;:</h2>
+  <p>Define un marco embebido que puede mostrar otra página web dentro de la actual.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;iframe src="https://www.ejemplo.com"&gt;&lt;/iframe&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;iframe&gt; se utiliza para incrustar contenido de otra página web dentro de la actual.</p><br>
+
+  <h2>44.&lt;audio&gt;:</h2>
+  <p>Define contenido de audio.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;audio controls&gt;</p>
+  <p>&nbsp;&nbsp;&lt;source src="audio.mp3" type="audio/mpeg"&gt;</p>
+  <p>&nbsp;&nbsp;Tu navegador no soporta el elemento de audio.&lt;/audio&gt;</p>
+   <audio controls>
+  <source src="cancion.mp3" type="audio/mpeg">
+  </audio>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;audio&gt; se utiliza para definir contenido de audio en un documento HTML.</p><br>
+
+  <h2>45.&lt;video&gt;:</h2>
+  <p>Define contenido de video.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;video controls&gt;</p>
+  <p>&nbsp;&nbsp;&lt;source src="video.mp4" type="video/mp4"&gt;</p>
+  <p>&nbsp;&nbsp;Tu navegador no soporta el elemento de video.&lt;/video&gt;</p>
+   <video controls>
+  <source src="video.mp4" type="video/mp4">
+  </video>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;video&gt; se utiliza para definir contenido de video en un documento HTML.</p><br>
+
+  <h2>46.&lt;source&gt;:</h2>
+  <p>Define una fuente para elementos multimedia como &lt;audio&gt; y &lt;video&gt;.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;source src="video.mp4" type="video/mp4"&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;source&gt; se utiliza para especificar múltiples fuentes para un elemento multimedia, permitiendo al navegador elegir la más adecuada.</p><br>
+
+  <h2>47.&lt;track&gt;:</h2>
+  <p>Define pistas de texto para elementos de video y audio.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;track kind="subtitles" src="subtitulos.vtt" srclang="es" label="Español"&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;track&gt; se utiliza para proporcionar pistas de texto, como subtítulos o descripciones, para elementos multimedia.</p><br>
+
+  <h2>48.&lt;canvas&gt;:</h2>
+  <p>Define un área de dibujo en la que se pueden renderizar gráficos mediante scripts.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;canvas id="miCanvas" width="200" height="100"&gt;&lt;/canvas&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;canvas&gt; se utiliza para definir un área de dibujo en la que se pueden renderizar gráficos mediante scripts, como JavaScript.</p><br>
+
+  <h2>49.&lt;svg&gt;:</h2>
+  <p>Define gráficos vectoriales escalables en un documento HTML.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;svg width="100" height="100"&gt;</p>
+  <p>&nbsp;&nbsp;&lt;circle cx="50" cy="50" r="40" stroke="black" stroke-width="2" fill="red" /&gt;</p>
+  <p>&lt;/svg&gt;</p>
+  <svg width="100" height="100">
+  <circle cx="50" cy="50" r="40" stroke="black" stroke-width="2" fill="red" />
+  </svg>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;svg&gt; se utiliza para definir gráficos vectoriales escalables, que pueden ser redimensionados sin perder calidad.</p><br>
+
+  <h2>50.&lt;b&gt;:</h2>
+  <p>Define texto en negrita.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;b&gt;Texto en negrita&lt;/b&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;b&gt; se utiliza para resaltar texto en negrita, pero no tiene un significado semántico fuerte.</p><br>
+
+  <h2>51.&lt;strong&gt;:</h2>
+  <p>Define texto en negrita con un significado semántico fuerte.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;strong&gt;Texto en negrita&lt;/strong&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;strong&gt; se utiliza para resaltar texto en negrita y también indica que el texto es de mayor importancia.</p><br>
+
+  <h2>52.&lt;i&gt;:</h2>
+  <p>Define texto en cursiva.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;i&gt;Texto en cursiva&lt;/i&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;i&gt; se utiliza para resaltar texto en cursiva, pero no tiene un significado semántico fuerte.</p><br>
+
+  <h2>53.&lt;em&gt;:</h2>
+  <p>Define texto enfatizado.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;em&gt;Texto enfatizado&lt;/em&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;em&gt; se utiliza para resaltar texto enfatizado, indicando que el texto es importante.</p><br>
+
+  <h2>54.&lt;u&gt;:</h2>
+  <p>Define texto subrayado.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;u&gt;Texto subrayado&lt;/u&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;u&gt; se utiliza para resaltar texto subrayado, pero no tiene un significado semántico fuerte.</p><br>
+
+  <h2>55.&lt;small&gt;:</h2>
+  <p>Define texto de tamaño reducido.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;small&gt;Texto pequeño&lt;/small&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;small&gt; se utiliza para reducir el tamaño del texto, generalmente para notas al pie o aclaraciones.</p><br>
+
+  <h2>56.&lt;mark&gt;:</h2>
+  <p>Define texto resaltado.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;mark&gt;Texto resaltado&lt;/mark&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;mark&gt; se utiliza para resaltar texto, indicando que es relevante o importante en el contexto.</p><br>
+
+  <h2>57.&lt;del&gt;:</h2>
+  <p>Define texto eliminado o tachado.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;del&gt;Texto eliminado&lt;/del&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;del&gt; se utiliza para indicar que un texto ha sido eliminado o modificado, generalmente mostrando una línea a través del texto.</p><br>
+
+  <h2>58.&lt;ins&gt;:</h2>
+  <p>Define texto insertado o añadido.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;ins&gt;Texto insertado&lt;/ins&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;ins&gt; se utiliza para indicar que un texto ha sido insertado o añadido, generalmente mostrando un subrayado en el texto.</p><br>
+
+  <h2>59.&lt;code&gt;:</h2>
+  <p>Define un fragmento de código informático.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;code&gt;console.log("Hola, mundo!");&lt;/code&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;code&gt; se utiliza para resaltar un fragmento de código, generalmente en un contexto de programación.</p><br>
+
+  <h2>60.&lt;pre&gt;:</h2>
+  <p>Define texto preformateado.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;pre&gt;Texto en un bloque preformateado&lt;/pre&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;pre&gt; se utiliza para mostrar texto en un formato predefinido, conservando espacios y saltos de línea.</p><br>
+
+   <h2>61.&lt;blockquote&gt;:</h2>
+   <p>Define una cita en bloque.</p>
+   <h3>Ejemplo:</h3>
+   <p>&lt;blockquote&gt;Esta es una cita en bloque.&lt;/blockquote&gt;</p>
+   <h3>Elemento adicional:</h3>
+   <p>la etiqueta &lt;blockquote&gt; se utiliza para resaltar citas largas o importantes, generalmente con sangría.</p><br>
+
+    <h2>62.&lt;q&gt;:</h2>
+   <p>Define una cita en línea.</p>
+   <h3>Ejemplo:</h3>
+   <p>&lt;q&gt;Esta es una cita en línea.&lt;/q&gt;</p>
+   <h3>Elemento adicional:</h3>
+   <p>la etiqueta &lt;q&gt; se utiliza para resaltar citas cortas dentro de un párrafo, generalmente con comillas.</p><br>
+
+   <h2>63.&lt;cite&gt;:</h2>
+   <p>Define una referencia a una obra.</p>
+   <h3>Ejemplo:</h3>
+   <p>&lt;cite&gt;Título de la obra&lt;/cite&gt;</p>
+   <h3>Elemento adicional:</h3>
+   <p>la etiqueta &lt;cite&gt; se utiliza para resaltar el título de una obra, como un libro, película o canción.</p><br>
+
+   <h2>64.&lt;time&gt;:</h2>
+   <p>Define una fecha o hora.</p>
+   <h3>Ejemplo:</h3>
+   <p>&lt;time&gt;2023-03-15&lt;/time&gt;</p>
+   <h3>Elemento adicional:</h3>
+   <p>la etiqueta &lt;time&gt; se utiliza para representar una fecha o una hora específica, facilitando su interpretación por parte de los navegadores y motores de búsqueda.</p><br>
+
+  <h2>65.&lt;address&gt;:</h2>
+  <p>Define información de contacto.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;address&gt;123 Calle Principal, Ciudad&lt;/address&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;address&gt; se utiliza para resaltar información de contacto, como direcciones físicas o direcciones de correo electrónico.</p><br>
+
+   <h2>66.&lt;script&gt;:</h2>
+   <p>Define un script de programación.</p>
+   <h3>Ejemplo:</h3>
+   <p>&lt;script&gt;console.log("Hola, mundo!");&lt;/script&gt;</p>
+   <h3>Elemento adicional:</h3>
+   <p>la etiqueta &lt;script&gt; se utiliza para incluir código JavaScript en un documento HTML.</p><br>
+
+  <h2>67.&lt;noscript&gt;:</h2>
+  <p>Define un contenido alternativo para navegadores que no soportan scripts.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;noscript&gt;JavaScript no está habilitado.&lt;/noscript&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;noscript&gt; se utiliza para mostrar un mensaje alternativo cuando JavaScript está deshabilitado o no es compatible.</p><br>
+
+   <h2>68.&lt;template&gt;:</h2>
+   <p>Define un contenido que no se renderiza de inmediato.</p>
+   <h3>Ejemplo:</h3>
+   <p>&lt;template&gt;&lt;p&gt;Este es un contenido de plantilla.&lt;/p&gt;&lt;/template&gt;</p>
+   <h3>Elemento adicional:</h3>
+   <p>la etiqueta &lt;template&gt; se utiliza para definir contenido que puede ser clonado y utilizado más tarde, sin ser renderizado de inmediato.</p><br>
+
+  <h2>69.&lt;slot&gt;:</h2>
+  <p>Define un espacio reservado para contenido en un componente web.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;slot&gt;Contenido del slot&lt;/slot&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;slot&gt; se utiliza en la creación de componentes web para definir áreas donde se puede insertar contenido personalizado.</p><br>
+
+  <h2>70.&lt;custom-element&gt;:</h2>
+  <p>Define un componente web personalizado.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;custom-element&gt;Contenido del elemento personalizado&lt;/custom-element&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;custom-element&gt; se utiliza para crear elementos HTML personalizados que encapsulan su propia funcionalidad y estilo.</p><br>
+
+  <h2>71.&lt;shadow-root&gt;:</h2>
+  <p>Define un árbol de DOM encapsulado para un componente web.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;custom-element&gt;&lt;shadow-root&gt;&lt;div&gt;Contenido del shadow root&lt;/div&gt;&lt;/shadow-root&gt;&lt;/custom-element&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;shadow-root&gt; se utiliza para crear un árbol de DOM separado que no afecta el DOM principal, permitiendo un mejor encapsulamiento y estilo.</p><br>
+
+  <h2>72.&lt;dd&gt;:</h2>
+  <p>Define un término en una lista de definiciones.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;dl&gt;&lt;dt&gt;Término&lt;/dt&gt;&lt;dd&gt;Definición del término&lt;/dd&gt;&lt;/dl&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;dd&gt; se utiliza para proporcionar la definición o descripción de un término en una lista de definiciones, que se define con la etiqueta &lt;dt&gt;.</p><br>
+  
+  <h2>73.&lt;dl&gt;:</h2>
+  <p>Define una lista de definiciones.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;dl&gt;</p>
+  <p>&nbsp;&nbsp;&lt;dt&gt;Término 1&lt;/dt&gt;</p>
+  <p>&nbsp;&nbsp;&lt;dd&gt;Definición del término 1&lt;/dd&gt;</p>
+  <p>&nbsp;&nbsp;&lt;dt&gt;Término 2&lt;/dt&gt;</p>
+  <p>&nbsp;&nbsp;&lt;dd&gt;Definición del término 2&lt;/dd&gt;</p>
+  <p>&lt;/dl&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;dl&gt; se utiliza para agrupar términos y sus definiciones en una lista de definiciones.</p><br>
+
+  <h2>74.&lt;dt&gt;:</h2>
+  <p>Define un término en una lista de definiciones.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;dt&gt;Término&lt;/dt&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;dt&gt; se utiliza para representar un término en una lista de definiciones, que se define junto con su definición utilizando la etiqueta &lt;dd&gt;.</p><br>
+
+  <h2>75.&lt;var&gt;:</h2>
+  <p>Define una variable en un contexto de programación.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;var&gt;x&lt;/var&gt; = 10;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;var&gt; se utiliza para declarar una variable en un contexto de programación, permitiendo almacenar y manipular datos.</p>
+
+  <h2>76.&lt;samp&gt;:</h2>
+  <p>Define un ejemplo de salida de un programa.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;samp&gt;Resultado: 42&lt;/samp&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;samp&gt; se utiliza para representar un fragmento de texto que muestra la salida de un programa o un ejemplo de código.</p>
+
+  <h2>77.&lt;kbd&gt;:</h2>
+  <p>Define la entrada del teclado.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;kbd&gt;Ctrl + C&lt;/kbd&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;kbd&gt; se utiliza para representar la entrada del teclado, indicando qué teclas deben ser presionadas por el usuario.</p>
+
+  <h2>78.&lt;output&gt;:</h2>
+  <p>Define un área de salida para resultados de un programa.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;output&gt;Resultado: 42&lt;/output&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;output&gt; se utiliza para representar el resultado de un cálculo o una acción realizada por un programa.</p>
+
+  <h2>79.&lt;tbody&gt;:</h2>
+  <p>Define el cuerpo de una tabla.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;table&gt;</p>
+  <p>&nbsp;&nbsp;&lt;thead&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;th&gt;Encabezado 1&lt;/th&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;th&gt;Encabezado 2&lt;/th&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;/tr&gt;</p>
+  <p>&nbsp;&nbsp;&lt;/thead&gt;</p>
+  <p>&nbsp;&nbsp;&lt;tbody&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Dato 1&lt;/td&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Dato 2&lt;/td&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;/tr&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Dato 3&lt;/td&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Dato 4&lt;/td&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;/tr&gt;</p>
+  <p>&nbsp;&nbsp;&lt;/tbody&gt;</p>
+  <p>&lt;/table&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;tbody&gt; se utiliza para agrupar el cuerpo de una tabla, separándolo del encabezado (&lt;thead&gt;) y del pie de página (&lt;tfoot&gt;).</p>
+
+  <h2>80.&lt;tfoot&gt;:</h2>
+  <p>Define el pie de página de una tabla.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;table&gt;</p>
+  <p>&nbsp;&nbsp;&lt;thead&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;th&gt;Encabezado 1&lt;/th&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;th&gt;Encabezado 2&lt;/th&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;/tr&gt;</p>
+  <p>&nbsp;&nbsp;&lt;/thead&gt;</p>
+  <p>&nbsp;&nbsp;&lt;tbody&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Dato 1&lt;/td&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Dato 2&lt;/td&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;/tr&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Dato 3&lt;/td&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Dato 4&lt;/td&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;/tr&gt;</p>
+  <p>&nbsp;&nbsp;&lt;/tbody&gt;</p>
+  <p>&nbsp;&nbsp;&lt;tfoot&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Total Dato 1&lt;/td&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Total Dato 2&lt;/td&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;/tr&gt;</p>
+  <p>&nbsp;&nbsp;&lt;/tfoot&gt;</p>
+  <p>&lt;/table&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;tfoot&gt; se utiliza para agrupar el pie de página de una tabla, permitiendo mostrar información resumida o totales.</p>
+
+  <h2>81.&lt;colgruo&gt;:</h2>
+  <p>Define un grupo de columnas en una tabla.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;table&gt;</p>
+  <p>&nbsp;&nbsp;&lt;colgroup&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;col span="2" style="background-color:lightgray"&gt;</p>
+  <p>&nbsp;&nbsp;&lt;/colgroup&gt;</p>
+  <p>&nbsp;&nbsp;&lt;thead&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;th&gt;Encabezado 1&lt;/th&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;th&gt;Encabezado 2&lt;/th&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;/tr&gt;</p>
+  <p>&nbsp;&nbsp;&lt;/thead&gt;</p>
+  <p>&nbsp;&nbsp;&lt;tbody&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Dato 1&lt;/td&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Dato 2&lt;/td&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;/tr&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Dato 3&lt;/td&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Dato 4&lt;/td&gt;</p>
+  <p>&nbsp;&nbsp;&nbsp;&nbsp;/tr&gt;</p>
+  <p>&nbsp;&nbsp;&lt;/tbody&gt;</p>
+  <p>&lt;/table&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;colgroup&gt; se utiliza para agrupar columnas en una tabla, permitiendo aplicar estilos o atributos a un conjunto de columnas.</p><br>
+
+  <h2>82.&lt;datalist&gt;:</h2>
+  <p>Define una lista de opciones predefinidas para un campo de entrada.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;input list="opciones" name="opcion"&gt;</p>
+  <p>&lt;datalist id="opciones"&gt;</p>
+  <p>&nbsp;&nbsp;&lt;option value="Opción 1"&gt;&lt;/option&gt;</p>
+  <p>&nbsp;&nbsp;&lt;option value="Opción 2"&gt;&lt;/option&gt;</p>
+  <p>&nbsp;&nbsp;&lt;option value="Opción 3"&gt;&lt;/option&gt;</p>
+  <p>&lt;/datalist&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;datalist&gt; se utiliza para proporcionar una lista de opciones predefinidas que el usuario puede seleccionar al completar un campo de entrada.</p><br>
+
+  <h2>83.&lt;dialog&gt;:</h2>
+  <p>Define un cuadro de diálogo o una ventana emergente.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;dialog&gt;</p>
+  <p>&nbsp;&nbsp;&lt;p&gt;Este es un cuadro de diálogo.&lt;/p&gt;</p>
+  <p>&nbsp;&nbsp;&lt;button&gt;Cerrar&lt;/button&gt;</p>
+  <p>&lt;/dialog&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;dialog&gt; se utiliza para crear cuadros de diálogo modales o no modales, que pueden contener cualquier tipo de contenido HTML.</p><br>
+
+  <h2>84.&lt;details&gt;:</h2>
+  <p>Define un widget que el usuario puede abrir y cerrar para ver más detalles.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;details&gt;</p>
+  <p>&nbsp;&nbsp;&lt;summary&gt;Más información&lt;/summary&gt;</p>
+  <p>&nbsp;&nbsp;&lt;p&gt;Este es el contenido adicional que se muestra al abrir el widget.&lt;/p&gt;</p>
+  <p>&lt;/details&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;details&gt; se utiliza para crear un widget que el usuario puede abrir y cerrar para ver más detalles, mejorando la experiencia de usuario al mostrar u ocultar contenido según sea necesario.</p><br>
+
+  <h2>85.&lt;summary&gt;:</h2>
+  <p>Define un resumen o título para el contenido de un elemento &lt;details&gt;.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;details&gt;</p>
+  <p>&nbsp;&nbsp;&lt;summary&gt;Más información&lt;/summary&gt;</p>
+  <p>&nbsp;&nbsp;&lt;p&gt;Este es el contenido adicional que se muestra al abrir el widget.&lt;/p&gt;</p>
+  <p>&lt;/details&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;summary&gt; se utiliza para proporcionar un título o resumen para el contenido de un elemento &lt;details&gt;, que es visible incluso cuando el contenido está oculto.</p><br>
+
+  <h2>86.&lt;meter&gt;:</h2>
+  <p>Define una barra de progreso o un medidor para valores dentro de un rango.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;meter value="70" min="0" max="100"&gt;70%&lt;/meter&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;meter&gt; se utiliza para representar visualmente un valor dentro de un rango, como el progreso de una tarea o el nivel de una medición.</p><br>
+
+  <h2>87.&lt;progress&gt;:</h2>
+  <p>Define una barra de progreso que indica el progreso de una tarea.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;progress value="70" max="100"&gt;70%&lt;/progress&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;progress&gt; se utiliza para representar visualmente el progreso de una tarea en curso, proporcionando una indicación clara del estado actual.</p><br>
+
+  <h2>88.&lt;wbr&gt;:</h2>
+  <p>Define un punto de ruptura opcional dentro de una palabra para mejorar el control de la presentación del texto.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;wbr&gt;Ejemplo de texto con un punto de ruptura&lt;/wbr&gt; opcional.</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;wbr&gt; se utiliza para sugerir un punto donde el navegador puede dividir una línea de texto si es necesario, mejorando la legibilidad en diseños responsivos.</p><br>
+
+  <h2>89.&lt;meter&gt;:</h2>
+  <p>Define una barra de progreso o un medidor para valores dentro de un rango.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;meter value="70" min="0" max="100"&gt;70%&lt;/meter&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;meter&gt; se utiliza para representar visualmente un valor dentro de un rango, como el progreso de una tarea o el nivel de una medición.</p><br>
+
+  <h2>90.&lt;embed&gt;:</h2>
+  <p>Define un contenedor para contenido externo, como un video o un documento.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;embed src="video.mp4" width="400" height="300"&gt;&lt;/embed&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;embed&gt; se utiliza para incrustar contenido externo en un documento HTML, permitiendo la integración de multimedia y otros recursos.</p><br>
+
+  <h2>91.&lt;object&gt;:</h2>
+  <p>Define un contenedor para contenido externo, como un video, una imagen o un documento.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;object data="video.mp4" width="400" height="300"&gt;&lt;/object&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;object&gt; se utiliza para incrustar contenido externo en un documento HTML, permitiendo la integración de multimedia y otros recursos.</p><br>
+
+  <h2>92.&lt;param&gt;:</h2>
+  <p>Define un parámetro para un elemento &lt;object&gt;.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;object data="video.mp4" width="400" height="300"&gt;</p>
+  <p>&nbsp;&nbsp;&lt;param name="autoplay" value="true"&gt;</p>
+  <p>&lt;/object&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;param&gt; se utiliza para definir parámetros adicionales para un elemento &lt;object&gt;, permitiendo personalizar su comportamiento.</p><br>
+
+  <h2>93.&lt;path&gt;:</h2>
+  <p>Define una ruta en un gráfico SVG.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;svg width="100" height="100"&gt;</p>
+  <p>&nbsp;&nbsp;&lt;path d="M10 10 H 90 V 90 H 10 Z" stroke="black" fill="transparent"/&gt;</p>
+  <p>&lt;/svg&gt;</p>
+  <svg width="100" height="100">
+  <path d="M10 10 H 90 V 90 H 10 Z" stroke="black" fill="transparent"/>
+  </svg>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;path&gt; se utiliza en gráficos SVG para definir formas complejas mediante una serie de comandos y coordenadas.</p><br>
+
+  <h2>94.&lt;polygon&gt;:</h2>
+  <p>Define un polígono en un gráfico SVG.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;svg width="100" height="100"&gt;</p>
+  <p>&nbsp;&nbsp;&lt;polygon points="50,10 90,90 10,90" stroke="black" fill="transparent"/&gt;</p>
+  <p>&lt;/svg&gt;</p>
+  <svg width="100" height="100">
+  <polygon points="50,10 90,90 10,90" stroke="black" fill="transparent"/>
+  </svg>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;polygon&gt; se utiliza en gráficos SVG para definir formas poligonales mediante una serie de puntos.</p><br>
+
+  <h2>95.&lt;figure&gt;:</h2>
+  <p>Define contenido ilustrativo, como imágenes o diagramas, junto con una leyenda.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;figure&gt;</p>
+  <p>&nbsp;&nbsp;&lt;img src="imagen.jpg" alt="Descripción de la imagen"&gt;</p>
+  <p>&nbsp;&nbsp;&lt;figcaption&gt;Leyenda de la imagen&lt;/figcaption&gt;</p>
+  <p>&lt;/figure&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;figure&gt; se utiliza para agrupar contenido ilustrativo, como imágenes o diagramas, junto con una leyenda proporcionada por la etiqueta &lt;figcaption&gt;.</p><br>
+
+  <h2>96.&lt;figcaption&gt;:</h2>
+  <p>Define una leyenda para un elemento &lt;figure&gt;.</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;figure&gt;</p>
+  <p>&nbsp;&nbsp;&lt;img src="imagen.jpg" alt="Descripción de la imagen"&gt;</p>
+  <p>&nbsp;&nbsp;&lt;figcaption&gt;Leyenda de la imagen&lt;/figcaption&gt;</p>
+  <p>&lt;/figure&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;figcaption&gt; se utiliza para proporcionar una leyenda o descripción para un elemento &lt;figure&gt;, mejorando la accesibilidad y el contexto del contenido ilustrativo.</p><br>
+
+  <h2>97.&lt;blink&gt;:</h2>
+  <p>Define texto que parpadea (obsoleto y no recomendado para su uso).</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;blink&gt;Texto que parpadea&lt;/blink&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;blink&gt; se utilizaba para crear texto parpadeante, pero su uso es obsoleto y no se recomienda en HTML5 debido a problemas de accesibilidad y usabilidad.</p><br>
+   
+  <h2>98.&lt;marquee&gt;:</h2>
+  <p>Define texto en movimiento (obsoleto y no recomendado para su uso).</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;marquee&gt;Texto en movimiento&lt;/marquee&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;marquee&gt; se utilizaba para crear texto en movimiento, pero su uso es obsoleto y no se recomienda en HTML5 debido a problemas de accesibilidad y usabilidad.</p><br>
+
+  <h2>99.&lt;center&gt;:</h2>
+  <p>Define un contenedor para centrar contenido (obsoleto y no recomendado para su uso).</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;center&gt;Texto centrado&lt;/center&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;center&gt; se utilizaba para centrar contenido en la página, pero su uso es obsoleto y no se recomienda en HTML5. Se sugiere utilizar CSS para el centrado de elementos.</p><br>
+
+  <h2>100.&lt;font&gt;:</h2>
+  <p>Define el estilo de fuente para el texto (obsoleto y no recomendado para su uso).</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;font face="Arial" color="red"&gt;Texto en rojo&lt;/font&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;font&gt; se utilizaba para definir el estilo de fuente, tamaño y color del texto, pero su uso es obsoleto y no se recomienda en HTML5. Se sugiere utilizar CSS para el estilo de texto.</p><br>
+
+  <h2>101.&lt;keygen&gt;:</h2>
+  <p>Define un control para generar pares de claves (obsoleto y no recomendado para su uso).</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;keygen name="clave"&gt;&lt;/keygen&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;keygen&gt; se utilizaba para generar pares de claves, pero su uso es obsoleto y no se recomienda en HTML5. Se sugiere utilizar métodos alternativos para la generación de claves.</p><br>
+
+  <h2>102.&lt;blink&gt;:</h2>
+  <p>Define texto que parpadea (obsoleto y no recomendado para su uso).</p>
+  <h3>Ejemplo:</h3>
+  <p>&lt;blink&gt;Texto que parpadea&lt;/blink&gt;</p>
+  <h3>Elemento adicional:</h3>
+  <p>la etiqueta &lt;blink&gt; se utilizaba para crear texto parpadeante, pero su uso es obsoleto y no se recomienda en HTML5 debido a problemas de accesibilidad y usabilidad.</p><br>
+
+</body>
+</html>
